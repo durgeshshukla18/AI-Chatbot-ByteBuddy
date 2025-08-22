@@ -23,6 +23,15 @@ function ChatbotInput({setChatHistory }) {
         // Update chat history
         setChatHistory((prevHistory) => [...prevHistory, { sender: 'user', message: userMessage }]);
 
+        // Simulate bot response
+        setTimeout(() => {
+            const botResponse = `This is a simulated response to: "${userMessage}"`;
+            console.log("Bot response:", botResponse);
+            setChatHistory((prevHistory) => [...prevHistory, { sender: 'bot', message: botResponse }]);
+        }, 1000); // Simulate a delay for bot response
+
+        
+
     }
 
 
